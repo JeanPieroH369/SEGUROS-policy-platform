@@ -6,13 +6,13 @@ services:
       context: ./mysql
     volumes:
       - ./mysql/data:/app/data
-      - /home/ubuntu/.aws/credentials:/root/.aws/credentials  # Montar el archivo de credenciales
+      - /home/ubuntu/.aws/credentials:/root/.aws/credentials  
     environment:
-      MYSQL_HOST: "54.211.30.164"   # Cambia a tu host de MySQL
-      MYSQL_PORT: "8000"           # Cambia al puerto de MySQL
-      MYSQL_USER: "root"          # Cambia a tu usuario de MySQL
-      MYSQL_PASSWORD: "utec"      # Cambia a tu contraseña de MySQL
-      MYSQL_DATABASE: "Clientes"  # Cambia a tu base de datos MySQL
+      MYSQL_HOST: "54.211.30.164"   
+      MYSQL_PORT: "8000"          
+      MYSQL_USER: "root"          
+      MYSQL_PASSWORD: "utec"      
+      MYSQL_DATABASE: "Clientes"  
       S3_BUCKET: "04c-cloud-07s02-proyecto-mysql"
 
   postgresql-ingesta:
